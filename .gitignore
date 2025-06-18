@@ -1,0 +1,34 @@
+# C/C++ object files
+*.o
+*.obj
+
+# C/C++ compiled binaries and libraries
+*.out
+*.exe
+*.a
+*.so
+*.dll
+*.lib
+
+# Debug symbol files (macOS, Windows)
+*.dSYM/
+*.pdb
+
+# Make/CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# IDE/Build system outputs
+*.log
+*.tmp
+*.swp
+
+# Editor configs
+.vscode/
+.idea/
+
+# Your own folders
+/dataset/
+/backup/
