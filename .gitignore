@@ -28,7 +28,7 @@ Makefile
 # Editor configs
 .vscode/
 .idea/
-
+.DS_Store/
 # Your own folders
 /dataset/
 /backup/
